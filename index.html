@@ -3,14 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Library Catalogue</title>
+    <title>My books</title>
     <script src="script.js" defer></script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <main class="container">
+        <h1 id="h1">My books list</h1>
 
-        
-    </div>
+        <label for="search-input">Search</label>
+        <form id="searchform">
+            <input type="text" name="search-input" id="search-input" placeholder="Anything">
+            <button type="submit" id="search-button">Search here</button>
+        </form>
+
+        <ul id="booklist"></ul>
+
+        <h2>Add a new book</h2>
+        <form id="bookform">
+            <input type="text" name="Title" id="title" placeholder="Book Title">
+            <input type="text" name="Author" id="author" placeholder="Author">
+            <input type="text" name="Genre" id="genre" placeholder="Genre">
+            <input type="number" name="Year" id="year" placeholder="Year">
+            <button type="submit">Add Book</button>
+        </form>
+        <p id="errorMessage"></p>
+    </main>                                           
 </body>
 </html>
