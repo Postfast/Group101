@@ -1,90 +1,98 @@
-*{box-sizing: border-box;}
+* {
+    box-sizing: border-box;
+}
 
-body{
-    font-family: system-ui, scans-serif;
+body {
     margin: 0;
-    padding: 1.5rem;
-    background: #f5f3ef;
-    color: #222;
+    padding: 24px 16px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+.container {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 28px;
+    background: whitesmoke;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
-header h1{margin: 0 0 .25rem ;}
-#summary{color: #555; margin: 0 0 1rem;}
+#h1 {
+    text-align: center;
+    color: blue;
+    margin:24px;
+}
 
-.controls{
+h2 {
+    font-size: 1.1rem;
+    margin: 28px 0 10px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input {
+    padding: 10px 12px;
+    font-size: 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 18px;
+    font-size: 1rem;
+    color: #ffffff;
+    background: #2563eb;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#searchform {
     display: flex;
-    flex-wrap: wrap;
-    gap: .75rem;
-    align-items: center;
-    margin-bottom: 1.5rem;
-}
-.controls select,
-.controls input,
-.add-book input,
-.add-book select{
-    padding: .4rem .6rem;
-    border: 1px solid #bbb;
-    border-radius: 6px;
-    font: inherit;
+    gap: 8px;
 }
 
-.book-list{
+#searchform input {
+    flex: 1;
+    min-width: 0;
+}
+
+#booklist {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+#booklist li {
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    border-radius: 6px;
+}
+
+#bookform {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 1rem;
+    gap: 10px;
 }
 
-.card{
-    background: #fff;
-    border: 1px solid #ddd;
-    border-left: 6px solid #2e7d32;
-    border-radius: 10px;
-    padding: 1rem;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
-    transition: transform.15s ease, opacity.15s ease;
+#bookform input {
+    width: 100%;
 }
 
-.card h3{margin: 0 0 .25rem;font-size: 1.1rem;}
-.card p{margin: .15rem 0; color: #555;font-size: .9rem;}
-
-.card button{
-    margin-top: .75rem;
-    padding: .4rem .8rem;
-    border: none;
-    border-radius: 6px;
-    background: #2e7d32;
-    color: #fff;
-    cursor: pointer;
-    font: inherit;
+#errorMessage {
+    color: red;
+    font-weight: 600;
+    text-align: center;
+    min-height: 1.2em;
+    margin: 12px 0 0;
 }
-
-.card button:hover{background: #1b5e1b;}
-
-.card.borrowed{
-    background: #eee;
-    border-left-color: #999;
-    opacity: .6;
-    transform: scale(.98);
-}
-
-.card.borrowed h3{
-    color: #888;
-    text-decoration: line-through;
-}
-
-.card.borrowed button{background: #607d8b;}
-
-.empty{color: #888; font-style: italic;}
-
-.add-book button{
-    padding: .4rem .9rem;
-    border: none;
-    border-radius: 6px;
-    background: #1565c0;
-    color: #fff;
-    cursor: pointer;
-    font: inherit;
-}
-
-.add-book button:hover{background: #0d47a1;}
-
